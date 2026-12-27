@@ -1,0 +1,12 @@
+numpy
+librosa
+matplotlib
+soundfile
+scipy
+torch
+openai-whisper
+transformers
+accelerate
+pyannote.audio
+jiwer
+pandas
